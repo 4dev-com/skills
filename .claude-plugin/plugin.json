@@ -1,0 +1,22 @@
+{
+  "name": "4dev",
+  "displayName": "4dev.com",
+  "version": "1.0.0",
+  "description": "Skills for working with 4dev.com through the 4dev.com connector: onboarding, tasks for subcontractors, team status, spend analytics, prepayment and document audit.",
+  "author": {
+    "name": "4dev.com",
+    "url": "https://4dev.com"
+  },
+  "homepage": "https://github.com/4dev-com/skills",
+  "repository": "https://github.com/4dev-com/skills",
+  "keywords": [
+    "4dev",
+    "subcontractors",
+    "tasks",
+    "prepayment",
+    "spend analytics",
+    "documents"
+  ],
+  "privacyPolicyUrl": "https://4dev.com/privacy-policy",
+  "license": "Apache-2.0"
+}

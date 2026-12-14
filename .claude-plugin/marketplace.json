@@ -1,0 +1,12 @@
+{
+  "name": "4dev-com",
+  "description": "4dev.com skills for Claude",
+  "owner": { "name": "4dev.com", "url": "https://4dev.com" },
+  "plugins": [
+    {
+      "name": "4dev",
+      "source": "./",
+      "description": "Skills for working with 4dev.com through the 4dev.com connector."
+    }
+  ]
+}
