@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "4dev": {
+      "type": "http",
+      "url": "https://api.4dev.com/customer-api/v1/mcp"
+    }
+  }
+}
