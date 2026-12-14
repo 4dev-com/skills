@@ -1,8 +1,37 @@
-# 4dev.com skills for AI assistants
+<p align="center">
+  <a href="https://4dev.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4dev-com/skills/main/.github/assets/logo-dark.svg">
+      <img src="https://raw.githubusercontent.com/4dev-com/skills/main/.github/assets/logo-light.svg" alt="4dev.com" width="320">
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">4dev.com skills for AI assistants</h1>
+
+<p align="center">
+  Agent Skills and a Claude plugin for your 4dev.com company account
+</p>
+
+<p align="center">
+  <a href="https://github.com/4dev-com/skills/releases/latest"><img src="https://img.shields.io/github/v/release/4dev-com/skills?label=release" alt="Latest release"></a>
+  <a href="https://github.com/4dev-com/skills/actions/workflows/check.yml"><img src="https://github.com/4dev-com/skills/actions/workflows/check.yml/badge.svg" alt="Check skills"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/4dev-com/skills" alt="License: Apache-2.0"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/4dev-com/skills/releases/latest/download/4dev-skills.zip"><b>Download</b></a>
+  ·
+  <a href="#install">Install</a>
+  ·
+  <a href="#skills">Skills</a>
+  ·
+  <a href="#safety">Safety</a>
+  ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
 Skills are ready-made instructions that help an AI assistant work with your 4dev.com company account: create tasks for subcontractors, check who needs a reminder, analyse spend, plan prepayment and reconcile documents. They follow the [Agent Skills](https://agentskills.io) format and work through the 4dev.com connector (MCP server). The skills hold no data and no credentials of their own: every number comes from 4dev.com through the connector, under your own sign-in.
-
-**[Download the skills (4dev-skills.zip)](https://github.com/4dev-com/skills/releases/latest/download/4dev-skills.zip)**
 
 ## Skills
 
