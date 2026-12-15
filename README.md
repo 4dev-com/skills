@@ -13,6 +13,8 @@
   Agent Skills and a Claude plugin for your 4dev.com company account
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-4dev-com-skills-1d79369a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-4dev-com-skills-1d79369a)
+
 <p align="center">
   <a href="https://github.com/4dev-com/skills/releases/latest"><img src="https://img.shields.io/github/v/release/4dev-com/skills?label=release" alt="Latest release"></a>
   <a href="https://github.com/4dev-com/skills/actions/workflows/check.yml"><img src="https://github.com/4dev-com/skills/actions/workflows/check.yml/badge.svg" alt="Check skills"></a>
